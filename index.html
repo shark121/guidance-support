@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Support — Guidance App</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: #0A0A0A;
+            color: #D1D5DB;
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .container {
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 60px 24px 100px;
+        }
+
+        .badge {
+            display: inline-block;
+            background: rgba(255, 107, 53, 0.12);
+            color: #FF6B35;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            padding: 6px 14px;
+            border-radius: 20px;
+            border: 1px solid rgba(255, 107, 53, 0.2);
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            color: #F9FAFB;
+            font-size: 40px;
+            font-weight: 800;
+            letter-spacing: -1px;
+            line-height: 1.15;
+            margin-bottom: 12px;
+        }
+
+        .subtitle {
+            color: #6B7280;
+            font-size: 16px;
+            margin-bottom: 48px;
+            max-width: 500px;
+        }
+
+        h2 {
+            color: #F9FAFB;
+            font-size: 22px;
+            font-weight: 700;
+            letter-spacing: -0.3px;
+            margin-top: 48px;
+            margin-bottom: 16px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #1F2937;
+        }
+
+        p {
+            margin-bottom: 16px;
+            font-size: 15px;
+        }
+
+        a {
+            color: #FF6B35;
+            text-decoration: none;
+            border-bottom: 1px solid rgba(255, 107, 53, 0.3);
+            transition: border-color 0.2s;
+        }
+
+        a:hover {
+            border-bottom-color: #FF6B35;
+        }
+
+        /* Contact Card */
+        .contact-card {
+            background: #11181C;
+            border: 1px solid #27272A;
+            border-radius: 20px;
+            padding: 32px;
+            margin: 32px 0;
+            text-align: center;
+        }
+
+        .contact-icon {
+            width: 64px;
+            height: 64px;
+            border-radius: 18px;
+            background: rgba(255, 107, 53, 0.12);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            font-size: 28px;
+        }
+
+        .contact-card h3 {
+            color: #F9FAFB;
+            font-size: 18px;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+
+        .contact-card p {
+            color: #9CA3AF;
+            font-size: 14px;
+            margin-bottom: 20px;
+        }
+
+        .email-btn {
+            display: inline-block;
+            background: #FF6B35;
+            color: #fff;
+            font-weight: 700;
+            font-size: 15px;
+            padding: 14px 32px;
+            border-radius: 14px;
+            text-decoration: none;
+            border: none;
+            transition: transform 0.15s, box-shadow 0.15s;
+            box-shadow: 0 6px 20px rgba(255, 107, 53, 0.3);
+        }
+
+        .email-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 28px rgba(255, 107, 53, 0.4);
+            border: none;
+        }
+
+        /* FAQ */
+        .faq-item {
+            background: #11181C;
+            border: 1px solid #27272A;
+            border-radius: 16px;
+            padding: 24px;
+            margin-bottom: 12px;
+        }
+
+        .faq-item h3 {
+            color: #F9FAFB;
+            font-size: 16px;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+
+        .faq-item p {
+            color: #9CA3AF;
+            font-size: 14px;
+            margin-bottom: 0;
+            line-height: 1.6;
+        }
+
+        /* Response Time */
+        .response-banner {
+            background: rgba(48, 209, 88, 0.08);
+            border-left: 3px solid #30D158;
+            padding: 16px 20px;
+            border-radius: 0 12px 12px 0;
+            margin: 24px 0;
+            font-size: 14px;
+            color: #9CA3AF;
+        }
+
+        .response-banner strong {
+            color: #30D158;
+        }
+
+        .footer {
+            margin-top: 64px;
+            padding-top: 32px;
+            border-top: 1px solid #1F2937;
+            text-align: center;
+            color: #4B5563;
+            font-size: 13px;
+        }
+
+        .footer span {
+            color: #FF6B35;
+        }
+
+        .footer a {
+            color: #6B7280;
+            border-bottom-color: transparent;
+        }
+
+        .footer a:hover {
+            color: #FF6B35;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 40px 20px 80px;
+            }
+
+            h1 {
+                font-size: 30px;
+            }
+
+            h2 {
+                font-size: 19px;
+            }
+
+            .contact-card {
+                padding: 24px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="badge">Support</div>
+        <h1>How Can We Help?</h1>
+        <p class="subtitle">
+            Having trouble with the Guidance App? We're here to help. Reach out and we'll get back to you as soon as
+            possible.
+        </p>
+
+        <!-- Contact -->
+        <div class="contact-card">
+            <div class="contact-icon">✉️</div>
+            <h3>Email Support</h3>
+            <p>Send us a message and we'll respond within 24–48 hours.</p>
+            <a href="mailto:boakyes175@gmail.com?subject=Guidance%20App%20Support%20Request" class="email-btn">
+                boakyes175@gmail.com
+            </a>
+        </div>
+
+        <div class="response-banner">
+            <strong>Typical response time:</strong> We aim to reply to all support requests within 24–48 hours during
+            business days.
+        </div>
+
+        <!-- What to include -->
+        <h2>When Contacting Us</h2>
+        <p>To help us resolve your issue quickly, please include:</p>
+        <div class="faq-item">
+            <h3>📱 Device &amp; OS</h3>
+            <p>e.g. iPhone 15, iOS 18.2 — or Samsung Galaxy S24, Android 15</p>
+        </div>
+        <div class="faq-item">
+            <h3>📝 Description</h3>
+            <p>A clear description of what happened, what you expected, and any error messages you saw.</p>
+        </div>
+        <div class="faq-item">
+            <h3>📸 Screenshots</h3>
+            <p>If possible, attach a screenshot showing the issue.</p>
+        </div>
+
+        <!-- FAQ -->
+        <h2>Frequently Asked Questions</h2>
+
+        <div class="faq-item">
+            <h3>How do I join a community?</h3>
+            <p>Go to Account → "Switch Community (Scan QR)" and scan the QR code provided by your church admin. You'll
+                be instantly connected.</p>
+        </div>
+
+        <div class="faq-item">
+            <h3>Why can't I hear the sermon audio?</h3>
+            <p>Make sure your phone is not on silent mode, and check your internet connection. The audio streams from
+                the cloud and requires a stable connection.</p>
+        </div>
+
+        <div class="faq-item">
+            <h3>How do I request a meeting with my pastor?</h3>
+            <p>Go to Account → "Request a Meeting" or tap the Meeting shortcut on your homepage. Fill in the title and
+                reason, and your admin will propose a time.</p>
+        </div>
+
+        <div class="faq-item">
+            <h3>How do I delete my account?</h3>
+            <p>Send an email to <a
+                    href="mailto:boakyes175@gmail.com?subject=Account%20Deletion%20Request">boakyes175@gmail.com</a>
+                with the subject "Account Deletion Request" and we'll process it within 30 days.</p>
+        </div>
+
+        <div class="faq-item">
+            <h3>Is my data secure?</h3>
+            <p>Yes. We use Supabase with enterprise-grade security for all data storage and authentication. Read our <a
+                    href="privacy-policy.html">Privacy Policy</a> for full details.</p>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            <p>&copy; 2026 <span>Guidance App</span>. All rights reserved.</p>
+            <p style="margin-top: 8px;">
+                <a href="privacy-policy.html">Privacy Policy</a>
+            </p>
+        </div>
+    </div>
+</body>
+
+</html>
